@@ -1,0 +1,16 @@
+export const initialCustomers = [
+  { id: 'CUST-001', name: 'Aarav Sharma', email: 'aarav.sharma@mail.com', orders: 12, totalSpent: 48250, lastOrder: '2026-08-11', status: 'Active' },
+  { id: 'CUST-002', name: 'Priya Menon', email: 'priya.menon@mail.com', orders: 8, totalSpent: 31980, lastOrder: '2026-08-11', status: 'Active' },
+  { id: 'CUST-003', name: 'Rohan Kapoor', email: 'rohan.kapoor@mail.com', orders: 5, totalSpent: 15420, lastOrder: '2026-08-10', status: 'Active' },
+  { id: 'CUST-004', name: 'Ishita Verma', email: 'ishita.verma@mail.com', orders: 3, totalSpent: 7890, lastOrder: '2026-08-10', status: 'Active' },
+  { id: 'CUST-005', name: 'Vikram Nair', email: 'vikram.nair@mail.com', orders: 21, totalSpent: 89340, lastOrder: '2026-08-09', status: 'VIP' },
+  { id: 'CUST-006', name: 'Ananya Iyer', email: 'ananya.iyer@mail.com', orders: 1, totalSpent: 2799, lastOrder: '2026-08-09', status: 'New' },
+  { id: 'CUST-007', name: 'Karan Malhotra', email: 'karan.malhotra@mail.com', orders: 9, totalSpent: 27650, lastOrder: '2026-08-08', status: 'Active' },
+  { id: 'CUST-008', name: 'Sneha Reddy', email: 'sneha.reddy@mail.com', orders: 4, totalSpent: 11200, lastOrder: '2026-08-08', status: 'Active' },
+  { id: 'CUST-009', name: 'Aditya Joshi', email: 'aditya.joshi@mail.com', orders: 2, totalSpent: 8998, lastOrder: '2026-08-07', status: 'New' },
+  { id: 'CUST-010', name: 'Meera Pillai', email: 'meera.pillai@mail.com', orders: 15, totalSpent: 42100, lastOrder: '2026-08-07', status: 'VIP' },
+  { id: 'CUST-011', name: 'Arjun Desai', email: 'arjun.desai@mail.com', orders: 6, totalSpent: 19870, lastOrder: '2026-08-06', status: 'Active' },
+  { id: 'CUST-012', name: 'Kavya Rao', email: 'kavya.rao@mail.com', orders: 1, totalSpent: 999, lastOrder: '2026-08-06', status: 'Inactive' },
+  { id: 'CUST-013', name: 'Nikhil Gupta', email: 'nikhil.gupta@mail.com', orders: 7, totalSpent: 23540, lastOrder: '2026-08-05', status: 'Active' },
+  { id: 'CUST-014', name: 'Diya Chatterjee', email: 'diya.chatterjee@mail.com', orders: 3, totalSpent: 6890, lastOrder: '2026-08-05', status: 'Active' },
+]
